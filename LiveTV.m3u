@@ -3,7 +3,8 @@
 #EXTINF:-1 tvg-logo=".png" group-title="Retro",MOCAVISION - Canal 48
 https://stream.televiaducto.com.do/secure-hls/canal48.m3u8?e=1794884468&t=d7f5aa7d2aaa679bc587cec000b06c77bc79213adf3e1c6d09a42a3ec0705778
 
-
+#EXTINF:-1 tvg-logo=".png" group-title="Retro",Nickelodeon Toons 
+https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
 
 #EXTINF:-1 tvg-logo=".png" group-title="Retro",televiaducto
 https://stream.televiaducto.com.do/secure-hls/canal3.m3u8?e=1794884696&t=1a128c222184f0ca514ee141d5f193a6070859c61ccae092963180e94862fccd
