@@ -1,27 +1,27 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="Canal LMS" tvg-name="Canal LMS" tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="     INDEPENDIENTES  ",Canal LMS | Mexico
+#EXTINF:-1 tvg-id="Canal LMS" tvg-name="Canal LMS" tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="INDEPENDIENTES",Canal LMS | Mexico
 https://183.giatvcdn.com/ssh101/ssh101/canallms/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal LMS" tvg-name="Canal LMS" tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="     INDEPENDIENTES  ",Canal LMS SD | Mexico
+#EXTINF:-1 tvg-id="Canal LMS" tvg-name="Canal LMS" tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="INDEPENDIENTES",Canal LMS SD | Mexico
 https://183.giatvcdn.com/ssh101/ssh101/canalvariado4/playlist.m3u8
 
-#EXTINF:-1 tvg-id="EnerGeek Retro" tvg-name="EnerGeek Retro" tvg-logo="https://i.imgur.com/2HZW3E2.png" group-title="     INDEPENDIENTES  ",EnerGeek Retro | Chile
+#EXTINF:-1 tvg-id="EnerGeek Retro" tvg-name="EnerGeek Retro" tvg-logo="https://i.imgur.com/2HZW3E2.png" group-title="INDEPENDIENTES",EnerGeek Retro | Chile
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
 
-#EXTINF:-1 tvg-id="EnerGeek Retro" tvg-name="EnerGeek Retro" tvg-logo="https://i.imgur.com/2HZW3E2.png" group-title="     INDEPENDIENTES  ",EnerGeek Retro op2 | Chile
+#EXTINF:-1 tvg-id="EnerGeek Retro" tvg-name="EnerGeek Retro" tvg-logo="https://i.imgur.com/2HZW3E2.png" group-title="INDEPENDIENTES",EnerGeek Retro op2 | Chile
 https://cl-2.backend.energeek.cl/bkp/egretro/mobile/index.m3u8?token=W3bEnerG33k2026
 
-#EXTINF:-1 tvg-id="EnerGeek Radio TV" tvg-name="EnerGeek Radio TV" tvg-logo="https://i.imgur.com/GmzkMUQ.jpg" group-title="     INDEPENDIENTES  ",Energeek Radio TV | Chile
+#EXTINF:-1 tvg-id="EnerGeek Radio TV" tvg-name="EnerGeek Radio TV" tvg-logo="https://i.imgur.com/GmzkMUQ.jpg" group-title="INDEPENDIENTES",Energeek Radio TV | Chile
 https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=W3bEnerG33k2026
 
-#EXTINF:-1 tvg-id="EnerGeek Radio TV" tvg-name="EnerGeek Radio TV" tvg-logo="https://i.imgur.com/GmzkMUQ.jpg" group-title="     INDEPENDIENTES  ",Energeek Radio TV op2 | Chile
+#EXTINF:-1 tvg-id="EnerGeek Radio TV" tvg-name="EnerGeek Radio TV" tvg-logo="https://i.imgur.com/GmzkMUQ.jpg" group-title="INDEPENDIENTES",Energeek Radio TV op2 | Chile
 https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=W3bEnerG33k2026
 
-#EXTINF:-1 tvg-id="Fanpop TV" tvg-name="Fanpop TV" tvg-logo="https://i.imgur.com/eKGk5FD.jpg" group-title="     INDEPENDIENTES  ",Fanpop TV | Chile
+#EXTINF:-1 tvg-id="Fanpop TV" tvg-name="Fanpop TV" tvg-logo="https://i.imgur.com/eKGk5FD.jpg" group-title="INDEPENDIENTES",Fanpop TV | Chile
 https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=W3bEnerG33k2026
 
-#EXTINF:-1 tvg-id="Fanpop TV" tvg-name="Fanpop TV" tvg-logo="https://i.imgur.com/eKGk5FD.jpg" group-title="     INDEPENDIENTES  ",Fanpop TV op2 | Chile
+#EXTINF:-1 tvg-id="Fanpop TV" tvg-name="Fanpop TV" tvg-logo="https://i.imgur.com/eKGk5FD.jpg" group-title="INDEPENDIENTES",Fanpop TV op2 | Chile
 https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=W3bEnerG33k2026
 
 
@@ -115,7 +115,7 @@ https://wifispeed.trapemn.tv:1936/comunales/caracola-tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Cartoon Classics" tvg-name="Cartoon Classics" tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="INFANTILES",Cartoon Classics | ND
 https://rpn.bozztv.com/gusa/gusa-cartoonclassics/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="Casa Grande TV" tvg-name="Casa Grande TV" tvg-logo="https://i.postimg.cc/mD9HVGPS/logo-cromo.png" group-title="     INDEPENDIENTES  ",Casa Grande TV | Argentina
+#EXTINF:-1 tvg-id="Casa Grande TV" tvg-name="Casa Grande TV" tvg-logo="https://i.postimg.cc/mD9HVGPS/logo-cromo.png" group-title="INDEPENDIENTES",Casa Grande TV | Argentina
 https://183.giatvcdn.com/giatv/giatv-cgtveplus/cgtveplus/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Central Tv" tvg-name="Central Tv" tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="FAMILIARES",Central Tv | Chile
@@ -229,7 +229,7 @@ https://stream.t5satelital.blog/hls/elfolklorico.m3u8
 #EXTINF:-1 tvg-id="El Hombre Araña" tvg-name="El Hombre Araña" tvg-logo="https://gia.tv/streams/pptv/210702.jpg?1758864551" group-title="INFANTILES",El Hombre Araña | 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210702/playlist.m3u8
 
-#EXTINF:-1 tvg-id="El Magic" tvg-name="El Magic" tvg-logo="https://i.imgur.com/bHoFrHs.png" group-title="     INDEPENDIENTES  ",El Magic | Argentina
+#EXTINF:-1 tvg-id="El Magic" tvg-name="El Magic" tvg-logo="https://i.imgur.com/bHoFrHs.png" group-title="INDEPENDIENTES",El Magic | Argentina
 https://kali.vdopanel.com:3957/stream/play.m3u8
 
 #EXTINF:-1 tvg-id="Extrema TV" tvg-name="Extrema TV" tvg-logo="https://imgur.com/PS3hllN.png" group-title="CINE",Extrema TV | Costa Rica
@@ -238,7 +238,7 @@ http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="Extrema TV Kids" tvg-name="Extrema TV Kids" tvg-logo="https://i.ibb.co/wYbrT2X/Logo-Extrema-TV-Kids.png" group-title="INFANTILES",Extrema TV Kids | ND
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Famypanc Tv" tvg-name="Famypanc Tv" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="     INDEPENDIENTES  ",Famypanc Tv | Spain
+#EXTINF:-1 tvg-id="Famypanc Tv" tvg-name="Famypanc Tv" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="INDEPENDIENTES",Famypanc Tv | Spain
 https://panctv.ddns.net/hls/es/live.m3u8
 
 #EXTINF:-1 tvg-id="Fox Kids Latino" tvg-name="Fox Kids Latino" tvg-logo="https://imgur.com/W6Zt5mM.png" group-title="INFANTILES",Fox Kids Latino | ND
@@ -250,10 +250,10 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211400/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox Kids BZ" tvg-name="Fox Kids BZ" tvg-logo="https://imgur.com/W6Zt5mM.png" group-title="INFANTILES",Fox Kids BZ | Brasil
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Frecuencia Musical TV" tvg-name="Frecuencia Musical TV" tvg-logo="https://i.imgur.com/SAWdc0u.png" group-title="     INDEPENDIENTES  ",Frecuencia Musical Tv | USA
+#EXTINF:-1 tvg-id="Frecuencia Musical TV" tvg-name="Frecuencia Musical TV" tvg-logo="https://i.imgur.com/SAWdc0u.png" group-title="INDEPENDIENTES",Frecuencia Musical Tv | USA
 https://s2.tvdatta.com:3307/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-id="Frecuencia Musical TV" tvg-name="Frecuencia Musical TV" tvg-logo="https://i.imgur.com/SAWdc0u.png" group-title="     INDEPENDIENTES  ",Frecuencia Musical Tv op2 | USA
+#EXTINF:-1 tvg-id="Frecuencia Musical TV" tvg-name="Frecuencia Musical TV" tvg-logo="https://i.imgur.com/SAWdc0u.png" group-title="INDEPENDIENTES",Frecuencia Musical Tv op2 | USA
 https://s2.tvdatta.com:3307/live/fmtvmatrizlive.m3u8
 
 #EXTINF:-1 tvg-id="Free TV" tvg-name="Free TV" tvg-logo="https://i.imgur.com/ADloLzp.jpg" group-title="CINE",FreeTV Accion | USA
@@ -310,7 +310,7 @@ https://183.giatvcdn.com/ssh101/ssh101/gextvaccess/playlist.m3u8
 #EXTINF:-1 tvg-id="Global TV" tvg-name="Global TV" tvg-logo="https://imgur.com/E912YCY.png" group-title="FAMILIARES",Global TV | Republica Dominicana
 https://5790d294af2dc.streamlock.net/lenaratv/lenaratv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Gogoplay TV" tvg-name="Gogoplay TV" tvg-logo="https://i.imgur.com/5OYccJH.png" group-title="     INDEPENDIENTES  ",Gogoplay TV | Bolivia
+#EXTINF:-1 tvg-id="Gogoplay TV" tvg-name="Gogoplay TV" tvg-logo="https://i.imgur.com/5OYccJH.png" group-title="INDEPENDIENTES",Gogoplay TV | Bolivia
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Goku Tv" tvg-name="Goku Tv" tvg-logo="https://m.media-amazon.com/images/I/51CeYLr3qCL._AC_SL1141_.jpg" group-title="JOVENES Y ADULTOS",Goku Tv | ND
@@ -319,7 +319,7 @@ https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8
 #EXTINF:-1 tvg-id="Hiel Music" tvg-name="Hiel Music" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="MUSICA",Hiel Music | ND
 https://live.obslivestream.com/hielmusic/index.m3u8
 
-#EXTINF:-1 tvg-id="Invasiva TV" tvg-name="Invasiva TV" tvg-logo="https://imgur.com/AuHSQ03.png" group-title="     INDEPENDIENTES  ",Invasiva TV | Paraguay
+#EXTINF:-1 tvg-id="Invasiva TV" tvg-name="Invasiva TV" tvg-logo="https://imgur.com/AuHSQ03.png" group-title="INDEPENDIENTES",Invasiva TV | Paraguay
 https://tv-omega-nine.vercel.app/hls/live.m3u8
 
 #EXTINF:-1 tvg-id="Iquique Tv" tvg-name="Iquique Tv" tvg-logo="https://iquiquetv.cl/wp-content/uploads/2020/05/iquiqueTV_logo_202005_272x90.png" group-title="FAMILIARES",Iquique Tv | Chile
@@ -394,10 +394,10 @@ https://183.giatvcdn.com/giatv/giatv-luchyxd/luchyxd/playlist.m3u8
 #EXTINF:-1 tvg-id="m2o Tv" tvg-name="m2o Tv" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="MUSICA",m2o Tv | Italia
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Magic Kids Tv" tvg-name="Magic Kids Tv" tvg-logo="https://i.imgur.com/aSJxuYm.png" group-title="     INDEPENDIENTES  ",Magic Kids Tv | Argentina
+#EXTINF:-1 tvg-id="Magic Kids Tv" tvg-name="Magic Kids Tv" tvg-logo="https://i.imgur.com/aSJxuYm.png" group-title="INDEPENDIENTES",Magic Kids Tv | Argentina
 https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Magic Kids" tvg-name="Magic Kids" tvg-logo="https://i.imgur.com/k8hx0C6.png" group-title="     INDEPENDIENTES  ",Magic Kids | Argentina
+#EXTINF:-1 tvg-id="Magic Kids" tvg-name="Magic Kids" tvg-logo="https://i.imgur.com/k8hx0C6.png" group-title="INDEPENDIENTES",Magic Kids | Argentina
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 
 #EXTINF:-1 tvg-id="Maria Vision" tvg-name="Maria Vision" tvg-logo="https://imagenes.gatotv.com/logos/ /oscuros/maria_vision.png" group-title="RELIGION",Maria vision | Mexico
@@ -418,7 +418,7 @@ https://cnn.hostlagarto.com/megacinetv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="MG TV" tvg-name="MG TV" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="FAMILIARES",MG TV | ND
 https://viewhn.com/mgtv/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Mi TV Television Clasica" tvg-name="Mi TV Television Clasica" tvg-logo="https://i.imgur.com/8rJZuk0.png"  group-title="     INDEPENDIENTES  ",Mi TV Television Clasica | USA
+#EXTINF:-1 tvg-id="Mi TV Television Clasica" tvg-name="Mi TV Television Clasica" tvg-logo="https://i.imgur.com/8rJZuk0.png"  group-title="INDEPENDIENTES",Mi TV Television Clasica | USA
 https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Mix Bolivia Tv" tvg-name="Mix Bolivia Tv" tvg-logo="https://imgur.com/P2k8ioD.jpg" group-title="FAMILIARES",Mix Bolivia Tv | Bolivia
@@ -457,7 +457,7 @@ https://edge.enhdtv.com/nexthd/index.m3u8
 #EXTINF:-1 tvg-id="Norte Informativo TV" tvg-name="Norte Informativo TV" tvg-logo="https://i.imgur.com/eaU4Mtu.png" group-title="FAMILIARES",Norte Informativo TV | Costa Rica
 https://videohd.live:19360/8076/8076.m3u8
 
-#EXTINF:-1 tvg-id="Nostalgia TV" tvg-name="Nostalgia TV" tvg-logo="https://imgur.com/eS1Zv5x.png" group-title="     INDEPENDIENTES  ",Nostalgia TV | Chile
+#EXTINF:-1 tvg-id="Nostalgia TV" tvg-name="Nostalgia TV" tvg-logo="https://imgur.com/eS1Zv5x.png" group-title="INDEPENDIENTES",Nostalgia TV | Chile
 https://183.giatvcdn.com/ssh101/ssh101/testvideo50/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Now 70" tvg-name="Now 70" tvg-logo="https://i.imgur.com/RRxC9Va.png" group-title="MUSICA",Now 70 | ND
@@ -478,28 +478,28 @@ https://mlb.essastream.com:8081/orbittv/index.m3u8
 #EXTINF:-1 tvg-id="Orbit TV" tvg-name="Orbit TV" tvg-logo="https://i.imgur.com/heJNpjQ.png" group-title="CINE",Orbit TV op2 | Republica Dominicana
 https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="Panc Tv HD canal 15.1" tvg-name="Panc Tv HD canal 15.1" tvg-logo="https://imgur.com/QqNcYvP.png" group-title="     INDEPENDIENTES  ",Panc Tv HD canal 15.1 | Argentina
+#EXTINF:-1 tvg-id="Panc Tv HD canal 15.1" tvg-name="Panc Tv HD canal 15.1" tvg-logo="https://imgur.com/QqNcYvP.png" group-title="INDEPENDIENTES",Panc Tv HD canal 15.1 | Argentina
 https://panctv.ddns.net/hls/ar/live.m3u8
 
-#EXTINF:-1 tvg-id="Panc Tv Peru HD" tvg-name="Panc Tv Peru HD" tvg-logo="https://imgur.com/ASVVkA0.png" group-title="     INDEPENDIENTES  ",Panc Tv Peru HD | Peru
+#EXTINF:-1 tvg-id="Panc Tv Peru HD" tvg-name="Panc Tv Peru HD" tvg-logo="https://imgur.com/ASVVkA0.png" group-title="INDEPENDIENTES",Panc Tv Peru HD | Peru
 https://panctv.ddns.net/hls/pe/live.m3u8
 
-#EXTINF:-1 tvg-id="Pantalla Clasica" tvg-name="Pantalla Clasica" tvg-logo="https://image.winudf.com/v2/image1/Y29tLnByb2RzaXMucGFudGFsbGFjbGFzaWNhX3NjcmVlbl8wXzE2NzE4MjM4NzRfMDgy/screen-0.jpg?fakeurl=1&type=.jpg" group-title="     INDEPENDIENTES  ",Pantalla Clasica | Ecuador
+#EXTINF:-1 tvg-id="Pantalla Clasica" tvg-name="Pantalla Clasica" tvg-logo="https://image.winudf.com/v2/image1/Y29tLnByb2RzaXMucGFudGFsbGFjbGFzaWNhX3NjcmVlbl8wXzE2NzE4MjM4NzRfMDgy/screen-0.jpg?fakeurl=1&type=.jpg" group-title="INDEPENDIENTES",Pantalla Clasica | Ecuador
 https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PBS Kids" tvg-name="PBS Kids" tvg-logo="https://i.imgur.com/sMVLdVq.png" group-title="INFANTILES",PBS Kids (Inglés) | USA
 https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Plenitud Juvenil" tvg-name="Plenitud Juvenil" tvg-logo="https://imgur.com/1tcjMAt.jpg" group-title="     INDEPENDIENTES  ",Plenitud Juvenil | Chile
+#EXTINF:-1 tvg-id="Plenitud Juvenil" tvg-name="Plenitud Juvenil" tvg-logo="https://imgur.com/1tcjMAt.jpg" group-title="INDEPENDIENTES",Plenitud Juvenil | Chile
 https://183.giatvcdn.com/giatvplayout7/giatv-209259/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Plenitud TV" tvg-name="Plenitud TV" tvg-logo="https://i.imgur.com/QGwcjNT.jpg" group-title="     INDEPENDIENTES  ",Plenitud TV HD | Chile
+#EXTINF:-1 tvg-id="Plenitud TV" tvg-name="Plenitud TV" tvg-logo="https://i.imgur.com/QGwcjNT.jpg" group-title="INDEPENDIENTES",Plenitud TV HD | Chile
 https://183.giatvcdn.com/ssh101/ssh101/testvideo40/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Plenitud TV 24/7" tvg-name="Plenitud TV 24/7" tvg-logo="https://imgur.com/8IqNSVN.png" group-title="     INDEPENDIENTES  ",Plenitud TV 24/7 | Chile
+#EXTINF:-1 tvg-id="Plenitud TV 24/7" tvg-name="Plenitud TV 24/7" tvg-logo="https://imgur.com/8IqNSVN.png" group-title="INDEPENDIENTES",Plenitud TV 24/7 | Chile
 https://183.giatvcdn.com/giatvplayout7/giatv-208727/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Plenitud TV 2 24/7" tvg-name="Plenitud TV 2 24/7" tvg-logo="https://imgur.com/PrDtIGr.png" group-title="     INDEPENDIENTES  ",Plenitud TV 2 | Chile
+#EXTINF:-1 tvg-id="Plenitud TV 2 24/7" tvg-name="Plenitud TV 2 24/7" tvg-logo="https://imgur.com/PrDtIGr.png" group-title="INDEPENDIENTES",Plenitud TV 2 | Chile
 https://183.giatvcdn.com/giatvplayout7/giatv-212033/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Portal FoxMix Tv" tvg-name="Portal FoxMix Tv" tvg-logo="http://i.imgur.com/63s1k43.png" group-title="MUSICA",Portal FoxMix Tv | Chile
@@ -508,13 +508,13 @@ https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8
 #EXTINF:-1 tvg-id="Presencia TV" tvg-name="Presencia TV" tvg-logo="https://i.imgur.com/CBaV0S8.png" group-title="FAMILIARES",Presencia TV | Peru
 https://183.giatvcdn.com/ssh101/ssh101/mitvenvivo/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Pride Tv" tvg-name="Pride Tv" tvg-logo="https://imgur.com/GseO61H.png" group-title="     INDEPENDIENTES  ",Pride Tv | Chile
+#EXTINF:-1 tvg-id="Pride Tv" tvg-name="Pride Tv" tvg-logo="https://imgur.com/GseO61H.png" group-title="INDEPENDIENTES",Pride Tv | Chile
 https://stream.pridetvlatam.cl/iptv/session/2/live.m3u8
 
 #EXTINF:-1 tvg-id="Primired" tvg-name="Primired" tvg-logo="https://i.ibb.co/pBZrJ3MJ/Logo-Primired.png" group-title="JOVENES Y ADULTOS",Primired | ND
 https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 
-#EXTINF:-1 tvg-id="PS Television" tvg-name="PS Television" tvg-logo="https://i.imgur.com/X0ooVPY.png" group-title="     INDEPENDIENTES  ",PS Television | Colombia
+#EXTINF:-1 tvg-id="PS Television" tvg-name="PS Television" tvg-logo="https://i.imgur.com/X0ooVPY.png" group-title="INDEPENDIENTES",PS Television | Colombia
 https://micanal.ovh/livestreams/182.W1QXCAQGTNP6.m3u8
 
 #EXTINF:-1 tvg-id="Quantica TV" tvg-name="Quantica TV" tvg-logo="https://i.imgur.com/OWAL8tz.png" group-title="FAMILIARES",Quantica TV | Argentina
@@ -526,7 +526,7 @@ https://stream2.xdevel.com/video0s975758-1048/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Radio Capital Tivu" tvg-name="Radio Capital Tivu" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="MUSICA",Radio Capital Tivu | Italia
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Radio Ipersonica TV" tvg-name="Radio Ipersonica TV" tvg-logo="https://i.imgur.com/8eSqC8L.png" group-title="     INDEPENDIENTES  ",Radio Ipersonica TV | Argentina
+#EXTINF:-1 tvg-id="Radio Ipersonica TV" tvg-name="Radio Ipersonica TV" tvg-logo="https://i.imgur.com/8eSqC8L.png" group-title="INDEPENDIENTES",Radio Ipersonica TV | Argentina
 https://183.giatvcdn.com/ssh101/ssh101/ipersonica/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Radio Old Time" tvg-name="Radio Old Time" tvg-logo="https://www.radioldtime.com.ar/data/files/logoradioldtime2-1.png" group-title="MUSICA",Radio Old Time | Argentina
@@ -541,10 +541,10 @@ https://stream.mediacorp.pe/srt/3/playlist.m3u8
 #EXTINF:-1 tvg-id="Retro Blast" tvg-name="Retro Blast" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="FAMILIARES",Retro Blast | ND
 https://retroblast.tv/hls/0/stream.m3u8
 
-#EXTINF:-1 tvg-id="Retro Magico" tvg-name="Retro Magico" tvg-logo="https://i.imgur.com/qFndbzN.png" group-title="     INDEPENDIENTES  ",Retro Magico | Argentina
+#EXTINF:-1 tvg-id="Retro Magico" tvg-name="Retro Magico" tvg-logo="https://i.imgur.com/qFndbzN.png" group-title="INDEPENDIENTES",Retro Magico | Argentina
 https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Retro Magico" tvg-name="Retro Magico" tvg-logo="https://i.imgur.com/qFndbzN.png" group-title="     INDEPENDIENTES  ",Retro Magico op2| Argentina
+#EXTINF:-1 tvg-id="Retro Magico" tvg-name="Retro Magico" tvg-logo="https://i.imgur.com/qFndbzN.png" group-title="INDEPENDIENTES",Retro Magico op2| Argentina
 https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Retro Music Tv" tvg-name="Retro Music Tv" tvg-logo="https://www.parsatv.com/index_files/channels/retromusic.png" group-title="MUSICA",Retro Music Tv | Checoslovaquia
@@ -568,25 +568,25 @@ https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/playlist.m3u8
 #EXTINF:-1 tvg-id="Retrotoons" tvg-name="Retrotoons" tvg-logo="https://i.ibb.co/8z827yd/Logo-Retrotoons.jpg" group-title="INFANTILES",Retrotoons op2 | ND
 https://183.giatvcdn.com/ssh101/ssh101/retrotoons/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Retro Tv Online" tvg-name="Retro Tv Online" tvg-logo="https://i.imgur.com/9crh886.png" group-title="     INDEPENDIENTES  ",Retro Tv Online | ND
+#EXTINF:-1 tvg-id="Retro Tv Online" tvg-name="Retro Tv Online" tvg-logo="https://i.imgur.com/9crh886.png" group-title="INDEPENDIENTES",Retro Tv Online | ND
 https://stream.enlineatv.net/hls/retrotv/index.m3u8
 
-#EXTINF:-1 tvg-id="RetroX TV" tvg-name="RetroX TV" tvg-logo="https://i.imgur.com/sDTp6BD.png" group-title="     INDEPENDIENTES  ",RetroX TV | Costa Rica
+#EXTINF:-1 tvg-id="RetroX TV" tvg-name="RetroX TV" tvg-logo="https://i.imgur.com/sDTp6BD.png" group-title="INDEPENDIENTES",RetroX TV | Costa Rica
 https://183.giatvcdn.com/giatvplayout7/giatv-209163/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="RetroX Tv Plus" tvg-name="RetroX Tv Plus" tvg-logo="https://i.imgur.com/sDTp6BD.png" group-title="     INDEPENDIENTES  ",RetroX Tv Plus | Costa Rica
+#EXTINF:-1 tvg-id="RetroX Tv Plus" tvg-name="RetroX Tv Plus" tvg-logo="https://i.imgur.com/sDTp6BD.png" group-title="INDEPENDIENTES",RetroX Tv Plus | Costa Rica
 https://stream-retroxtv.site/w/QNibZ7nyJCWBSqNgme03EG4r.m3u8
 
 #EXTINF:-1 tvg-id="Sabor Tv" tvg-name="Sabor Tv" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="MUSICA",Sabor Tv | ND
 https://v1.tustreaming.cl/sabortv/index.m3u8
 
-#EXTINF:-1 tvg-id="Sicardi TV" tvg-name="Sicardi TV" tvg-logo="https://i.imgur.com/S0k40t9.png" group-title="     INDEPENDIENTES  ",Sicardi TV | Argentina
+#EXTINF:-1 tvg-id="Sicardi TV" tvg-name="Sicardi TV" tvg-logo="https://i.imgur.com/S0k40t9.png" group-title="INDEPENDIENTES",Sicardi TV | Argentina
 https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
 
 #EXTINF:-1 tvg-id="SKYFLIX Movies" tvg-name="SKYFLIX Movies" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="CINE",SKYFLIX Movies | ND
 https://stream.visual777.com/hls/out_3071/index.m3u8
 
-#EXTINF:-1 tvg-id="Sueños Grup" tvg-name="Sueños Grup" tvg-logo="https://i.imgur.com/VNI6CLc.png" group-title="     INDEPENDIENTES  ",Sueños Grup | Argentina
+#EXTINF:-1 tvg-id="Sueños Grup" tvg-name="Sueños Grup" tvg-logo="https://i.imgur.com/VNI6CLc.png" group-title="INDEPENDIENTES",Sueños Grup | Argentina
 https://vtm1.msinteractiva.com/suenosgrouptv/suenosgrouptv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Sumaq Tv" tvg-name="Sumaq Tv" tvg-logo="https://imgur.com/KFEXk4c.png" group-title="FAMILIARES",Sumaq Tv | ND
@@ -613,16 +613,16 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208260/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="Taltal Tv Series Anime" tvg-name="Taltal Tv Series Anime" tvg-logo="https://i.imgur.com/9efjPBA.png" group-title="JOVENES Y ADULTOS",Taltal Tv Series Anime | Argentina
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Tele Estrella" tvg-name="Tele Estrella" tvg-logo="https://i.imgur.com/KInLL0H.png" group-title="     INDEPENDIENTES  ",Tele Estrella | Argentina
+#EXTINF:-1 tvg-id="Tele Estrella" tvg-name="Tele Estrella" tvg-logo="https://i.imgur.com/KInLL0H.png" group-title="INDEPENDIENTES",Tele Estrella | Argentina
 https://183.giatvcdn.com/ssh101/ssh101/estrella/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Teleclasica" tvg-name="Teleclasica" tvg-logo="https://i.imgur.com/9vjGB3C.jpg" group-title="     INDEPENDIENTES  ",Teleclasica | Mexico
+#EXTINF:-1 tvg-id="Teleclasica" tvg-name="Teleclasica" tvg-logo="https://i.imgur.com/9vjGB3C.jpg" group-title="INDEPENDIENTES",Teleclasica | Mexico
 https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Telemas" tvg-name="Telemas" tvg-logo="https://imgur.com/JkJ4RWn.png" group-title="FAMILIARES",Telemas | Costarica
 https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-id="TeleMix" tvg-name="TeleMix" tvg-logo="https://1.bp.blogspot.com/-KCHZEZEctCk/YAaMGRW33wI/AAAAAAAIR14/yXNLqB4BuPgKeu-G2o4faPuUrcwfm1fjgCK4BGAYYCw/s910/la%2Bmix%2B2.jpg" group-title="     INDEPENDIENTES  ",TeleMix | Argentina
+#EXTINF:-1 tvg-id="TeleMix" tvg-name="TeleMix" tvg-logo="https://1.bp.blogspot.com/-KCHZEZEctCk/YAaMGRW33wI/AAAAAAAIR14/yXNLqB4BuPgKeu-G2o4faPuUrcwfm1fjgCK4BGAYYCw/s910/la%2Bmix%2B2.jpg" group-title="INDEPENDIENTES",TeleMix | Argentina
 https://183.giatvcdn.com/giatv/giatv-telemixenvivo/telemixenvivo/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Telenorte" tvg-name="Telenorte" tvg-logo="https://m.media-amazon.com/images/I/61OB7-TXTmL.png" group-title="FAMILIARES",Telenorte | ND
@@ -646,7 +646,7 @@ https://s1.tvdatta.com:3582/live/telesurlive.m3u8
 #EXTINF:-1 tvg-id="Tierra Mia" tvg-name="Tierra Mia" tvg-logo="https://imgur.com/1ffqn4i.png" group-title="FAMILIARES",Tierra Mia | Argentina
 https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/main.m3u8#t=0.1
 
-#EXTINF:-1 tvg-id="Tigueritos TV" tvg-name="Tigueritos TV" tvg-logo="https://i.imgur.com/sI2lUuY.png" group-title="     INDEPENDIENTES  ",Tigueritos TV | Republica Dominicana
+#EXTINF:-1 tvg-id="Tigueritos TV" tvg-name="Tigueritos TV" tvg-logo="https://i.imgur.com/sI2lUuY.png" group-title="INDEPENDIENTES",Tigueritos TV | Republica Dominicana
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Tom y Jerry" tvg-name="Tom y Jerry" tvg-logo="https://w7.pngwing.com/pngs/28/710/png-transparent-tom-and-jerry-tom-and-jerry-heroes-logo-fictional-character.png" group-title="INFANTILES",Tom y Jerry 24/7
@@ -685,10 +685,10 @@ https://vs20.live.opencaster.com/lukas123_d30f55db/index.m3u8
 #EXTINF:-1 tvg-id="TV Costa" tvg-name="TV Costa" tvg-logo="https://tvcosta.cl/wp-content/uploads/2022/12/TV-Costa-768x768.jpg" group-title="FAMILIARES",Tv Costa | Chile
 https://tvcosta.gleeze.com/memfs/39cef946-1aac-4418-8df8-6d8ff6d0a680.m3u8
 
-#EXTINF:-1 tvg-id="TV Retro Palmares" tvg-name="TV Retro Palmares" tvg-logo="https://i.imgur.com/bdXY34n.png" group-title="     INDEPENDIENTES  ",TV Retro Palmares | Costa Rica
+#EXTINF:-1 tvg-id="TV Retro Palmares" tvg-name="TV Retro Palmares" tvg-logo="https://i.imgur.com/bdXY34n.png" group-title="INDEPENDIENTES",TV Retro Palmares | Costa Rica
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalmares/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVS Retro" tvg-name="TVS Retro" tvg-logo="https://i.imgur.com/JV6Po2k.png" group-title="     INDEPENDIENTES  ",TVS Retro | Guatemala
+#EXTINF:-1 tvg-id="TVS Retro" tvg-name="TVS Retro" tvg-logo="https://i.imgur.com/JV6Po2k.png" group-title="INDEPENDIENTES",TVS Retro | Guatemala
 https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
 
 #EXTINF:-1 tvg-id="UCV TV" tvg-name="UCV TV" tvg-logo="https://imgur.com/dHpRNM5.png" group-title="FAMILIARES",UCV TV | Chile
@@ -706,19 +706,19 @@ https://183.giatvcdn.com/ssh101/ssh101/variedtvonline/playlist.m3u8
 #EXTINF:-1 tvg-id="Vida al Maximo" tvg-name="Vida al Maximo" tvg-logo="https://imgur.com/AFTQojf.png" group-title="FAMILIARES",Vida al Maximo | Argentina
 https://183.giatvcdn.com/ssh101/ssh101/vidaalmaximo11/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Voice Over Radio TV" tvg-name="Voice Over Radio TV" tvg-logo="https://i.imgur.com/qhLnq2W.png" group-title="     INDEPENDIENTES  ",Voice Over Radio TV | Costa Rica
+#EXTINF:-1 tvg-id="Voice Over Radio TV" tvg-name="Voice Over Radio TV" tvg-logo="https://i.imgur.com/qhLnq2W.png" group-title="INDEPENDIENTES",Voice Over Radio TV | Costa Rica
 https://cloudvideo.servers10.com:8081/8198/index.m3u8
 
 #EXTINF:-1 tvg-id="Wording TV HD" tvg-name="Wording TV HD" tvg-logo="https://i.imgur.com/ztnvd21.png" group-title="JOVENES Y ADULTOS",Wording TV HD | Brasil
 https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Wow Documentary" tvg-name="Wow Documentary" tvg-logo="https://i.ibb.co/mCLdn5MR/Logo-Wow-Documentary.png" group-title="     INDEPENDIENTES  ",Wow Documentary | Colombia
+#EXTINF:-1 tvg-id="Wow Documentary" tvg-name="Wow Documentary" tvg-logo="https://i.ibb.co/mCLdn5MR/Logo-Wow-Documentary.png" group-title="INDEPENDIENTES",Wow Documentary | Colombia
 https://183.giatvcdn.com/ssh101/ssh101/wowdocumentary/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Wow Movies" tvg-name="Wow Movies" tvg-logo="https://i.imgur.com/RaXzDvv.png" group-title="     INDEPENDIENTES  ",Wow Movies | Colombia
+#EXTINF:-1 tvg-id="Wow Movies" tvg-name="Wow Movies" tvg-logo="https://i.imgur.com/RaXzDvv.png" group-title="INDEPENDIENTES",Wow Movies | Colombia
 https://183.giatvcdn.com/ssh101/ssh101/wowchannelsd/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Wow Movies" tvg-name="Wow Movies" tvg-logo="https://i.imgur.com/RaXzDvv.png" group-title="     INDEPENDIENTES  ",Wow Movies op2 | Colombia
+#EXTINF:-1 tvg-id="Wow Movies" tvg-name="Wow Movies" tvg-logo="https://i.imgur.com/RaXzDvv.png" group-title="INDEPENDIENTES",Wow Movies op2 | Colombia
 https://183.giatvcdn.com/giatv/giatv-wowmovies/wowmovies/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Wow Tv" tvg-name="Wow Tv" tvg-logo="https://imgur.com/Kbjf0An.png" group-title="CINE",Wow Tv | El Salvador
@@ -745,10 +745,10 @@ https://cloud.fastchannel.es/mic/manifiest/hls/zaztv_distro/zaztv.m3u8
 #EXTINF:-1 tvg-id="ZoyTV" tvg-name="ZoyTV" tvg-logo="https://imgur.com/L6uo1Ua.png" group-title="FAMILIARES",ZoyTV | Bolivia
 https://travelxp-travelxp-5-es.lg.wurl.tv/3000.m3u8
 
-#EXTINF:-1 tvg-id="Zyoon Tv" tvg-name="Zyoon Tv" tvg-logo="https://static.wixstatic.com/media/b22f37_7e1ad23da568470192dd27b54b845681%7Emv2.jpg" group-title="     INDEPENDIENTES  ",Zyoon Tv | Uruguay
+#EXTINF:-1 tvg-id="Zyoon Tv" tvg-name="Zyoon Tv" tvg-logo="https://static.wixstatic.com/media/b22f37_7e1ad23da568470192dd27b54b845681%7Emv2.jpg" group-title="INDEPENDIENTES",Zyoon Tv | Uruguay
 https://183.giatvcdn.com/ssh101/ssh101/onlinezyoontv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Zyoon Tv" tvg-name="Zyoon Tv" tvg-logo="https://static.wixstatic.com/media/b22f37_7e1ad23da568470192dd27b54b845681%7Emv2.jpg" group-title="     INDEPENDIENTES  ",Zyoon Tv op2 | Uruguay
+#EXTINF:-1 tvg-id="Zyoon Tv" tvg-name="Zyoon Tv" tvg-logo="https://static.wixstatic.com/media/b22f37_7e1ad23da568470192dd27b54b845681%7Emv2.jpg" group-title="INDEPENDIENTES",Zyoon Tv op2 | Uruguay
 https://183.giatvcdn.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="24 Horas TVE" tvg-name="24 Horas TVE" tvg-logo="https://imagenes.gatotv.com/logos/ /oscuros/24_horas_tve.png" group-title="NOTICIAS",24h TVE | Spain
@@ -768,15 +768,6 @@ https://live.presstv.ir/hls/hispantv_5_482/index.m3u8
 
 #EXTINF:-1 tvg-id="RT en Espanol" tvg-name="RT en Espanol" tvg-logo="https://media.tvalacarta.info/ /256x256/rtspan.png" group-title="NOTICIAS",RT en Espanol | Rusia
 https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
-
-
-
-
-
-
-
-
-
 
 
 
